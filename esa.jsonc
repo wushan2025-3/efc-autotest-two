@@ -1,5 +1,8 @@
 {
   "name": "express",
   "installCommand": "npm ci",
-  "buildCommand": "npm run --if-present build"
+  "buildCommand": "npm run --if-present build",
+  "edgeFunctionFirst": [
+    "/api/*"
+  ]
 }
