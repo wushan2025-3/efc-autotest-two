@@ -127,6 +127,8 @@ async function ossClient(inst, net) {
     accessKeySecret: c.accessKeySecret,
     stsToken: c.securityToken,
     secure: true,
+    // 短超时：不可达链路快速失败，避免挂到边缘 524
+    timeout: 15 * 1000,
     refreshSTSToken: async () => {
       const n = await cloudCredential().getCredential();
       return { accessKeyId: n.accessKeyId, accessKeySecret: n.accessKeySecret, stsToken: n.securityToken };
