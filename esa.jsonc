@@ -2,10 +2,6 @@
   "name": "express",
   "installCommand": "npm ci",
   "buildCommand": "npm run --if-present build",
-  "edgeFunctionFirst": [
-    "/health",
-    "/api/*",
-    "/api/v?/users",
-    "api/"
-  ]
+  "edgeFunctionFirst": ["/health", "/api/*", "/api/v?/users", "api/"],
+  "entry": "/index.js"
 }
